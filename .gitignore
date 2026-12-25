@@ -1,0 +1,19 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# IDE and user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
